@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-multipart
+insightface
+onnxruntime
+opencv-python-headless
+numpy
+Pillow
+pymongo
+motor
+python-dotenv
+pydantic
+pydantic-settings
+google-cloud-storage
+pytz
+httpx
